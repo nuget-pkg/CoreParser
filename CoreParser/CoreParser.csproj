@@ -4,7 +4,7 @@
     <IsPackable>true</IsPackable>
     <LangVersion>latest</LangVersion>
     <TargetFrameworks>netstandard2.0;net462;net8.0</TargetFrameworks>
-    <Version>2026.0617.1630.06</Version>
+    <Version>2026.0618.0554.12</Version>
     <Nullable>disable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
     <Title>CoreParser Library</Title>
