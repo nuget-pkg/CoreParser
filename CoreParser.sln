@@ -1,18 +1,18 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
-VisualStudioVersion = 18.4.11620.152 stable
+VisualStudioVersion = 18.4.11620.152
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CoreParser.Demo", "CoreParser.Demo\CoreParser.Demo.csproj", "{B7941BBE-CC9A-4768-AC82-21A80B963484}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CoreParser", "CoreParser\CoreParser.csproj", "{CC21E161-2171-4064-B889-52A8AE215CDD}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CoreParser.Test", "CoreParser.Test\CoreParser.Test.csproj", "{4A5D801D-F2F3-465F-8AC8-D44B9E5ECF67}"
-EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{6E275F2A-B7DC-4A90-BC87-EAF77D312E0F}"
 	ProjectSection(SolutionItems) = preProject
 		.editorconfig = .editorconfig
 	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreParser.Unit", "CoreParser.Unit\CoreParser.Unit.csproj", "{15EE7405-F1AB-6CB6-F598-6D4DCBBD5263}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -28,10 +28,10 @@ Global
 		{CC21E161-2171-4064-B889-52A8AE215CDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CC21E161-2171-4064-B889-52A8AE215CDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CC21E161-2171-4064-B889-52A8AE215CDD}.Release|Any CPU.Build.0 = Release|Any CPU
-		{4A5D801D-F2F3-465F-8AC8-D44B9E5ECF67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{4A5D801D-F2F3-465F-8AC8-D44B9E5ECF67}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{4A5D801D-F2F3-465F-8AC8-D44B9E5ECF67}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{4A5D801D-F2F3-465F-8AC8-D44B9E5ECF67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15EE7405-F1AB-6CB6-F598-6D4DCBBD5263}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15EE7405-F1AB-6CB6-F598-6D4DCBBD5263}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15EE7405-F1AB-6CB6-F598-6D4DCBBD5263}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15EE7405-F1AB-6CB6-F598-6D4DCBBD5263}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

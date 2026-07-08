@@ -14,7 +14,7 @@ EchoWebLink(
 Debug(new { args });
 var answer = 11 + 22;
 Debug(new { answer });
-ExpectEquivalent(
+ExpectIdentical(
     expected: 333,
     actual: answer,
     hint: new

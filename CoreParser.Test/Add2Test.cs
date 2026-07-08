@@ -1,8 +1,9 @@
-﻿using System;
+﻿using Core;
+using Global;
+using NUnit.Framework;
+using System;
 using System.Collections.Generic;
 using System.Linq;
-using NUnit.Framework;
-using Global;
 using static Global.EasyObjectClassic;
 
 // ReSharper disable once CheckNamespace
@@ -24,5 +25,8 @@ public class Add2Test
         //string ss = e.Value.Dynamic;
         //Assert.That(ss, Is.EqualTo("AAA"));
         //Assert.That((string)(e.Value.Dynamic), Is.EqualTo("AAA"));
+        JsoncHandler handler = new JsoncHandler(numberAsDecimal: true);
+        var result = handler.ParseJson("{\"a\":111,\"b\":222}");
+        Log(result);
     }
 }
